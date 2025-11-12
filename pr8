@@ -1,0 +1,22 @@
+def main():
+    try:
+     
+        path = r"E:\универ\пайтон\пр 8\students_questions.txt"
+
+        with open(path, "w", encoding="utf-8") as file:
+            file.write("Студент 1: Виниченко\n")
+            file.write("Питання: Поясніть різницю між списком (list) і кортежем (tuple) у Python.\n")
+            file.write("Відповідь студента 2:\n")
+
+        print(f"Файл успішно створено за шляхом: {path}")
+
+    except FileNotFoundError:
+        print("Помилка: вказаний шлях не існує.")
+    except PermissionError:
+        print("Помилка: відсутній дозвіл на запис у цю папку.")
+    except Exception as e:
+        print(f"Сталася непередбачена помилка: {e}")
+
+if __name__ == "__main__":
+    main()
+
